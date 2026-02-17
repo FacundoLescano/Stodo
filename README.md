@@ -2,6 +2,10 @@
 
 Sistema de generacion de material de estudio impulsado por inteligencia artificial. Los usuarios pueden registrarse, iniciar sesion, generar contenido educativo estructurado a partir de un tema y gestionar sus temas favoritos.
 
+<img width="1883" height="916" alt="3" src="https://github.com/user-attachments/assets/fe222b89-73c8-4d80-b908-a05efe04f117" />
+<img width="1896" height="907" alt="2" src="https://github.com/user-attachments/assets/f2c0a71a-d887-436a-88f9-d2843ab9430f" />
+<img width="1912" height="896" alt="1" src="https://github.com/user-attachments/assets/a292e24f-350d-44ba-9096-0fde32b997aa" />
+
 ## Tecnologias
 
 - **Backend:** Django 5.2.11
